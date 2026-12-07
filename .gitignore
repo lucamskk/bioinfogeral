@@ -14,3 +14,23 @@ tarefa2/rna_seq_project/
 *.RData
 *.Rhistory
 .Rproj.user/
+
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.conda/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.bak
+*.tmp
+.vscode/
+
+# Mapas intermediários de docking
+*.map
+*.fld
+*.xyz
